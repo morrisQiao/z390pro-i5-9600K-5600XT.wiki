@@ -9,7 +9,9 @@ OCS: No schema for BootProtect at 4 index, context security
 OCS: Failed to calculate size of false field containing empty as type integer
 
 OCS: No schema for DeduplicateBootOrder at 0 index, context Quirks 
+
 `
+
 Solution : Update config.plist version to the same version of OC
 
 `
